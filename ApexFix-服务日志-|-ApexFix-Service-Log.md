@@ -1,3 +1,0 @@
-  欢迎来到 ApexFix 服务日志！这里是记录我们工作历史的地方，我们会不定期更新近期完成的服务案例。从家庭维修到紧急疏通，从家居安装到园艺施工，我们的每一次用心服务都在这里留下足迹。希望这些记录能让您更了解我们的专业与责任心！
-
-  Welcome to the ApexFix Service Log! This is where we record our service history and share updates on our completed projects. From home repairs to emergency unclogging, from furniture installation to garden maintenance, every dedicated service we provide is documented here. We hope these entries help you better understand our professionalism and commitment!
